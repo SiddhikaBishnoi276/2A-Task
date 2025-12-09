@@ -1,0 +1,38 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+ footer {
+ 
+  font-size: 1rem;
+  background-color: rgb(1, 1, 32);
+  color: white;
+ 
+    padding: 30px;
+   width: 100%;
+   
+
+}
+
+footer h4 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+@media (min-width: 768px ) {
+    
+    footer {
+   
+    position: relative;
+  width: 100%;
+  
+  font-size: 1rem;
+  background-color: rgb(1, 1, 32);
+  color: white;
+
+   
+
+}
+}

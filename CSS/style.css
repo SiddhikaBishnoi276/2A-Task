@@ -1,0 +1,64 @@
+/*
+question 12
+
+body {
+    
+
+    margin: 0; 
+    padding: 0; 
+    background-color: white; 
+}
+
+
+.site-footer {
+    background-color: #2c3e50; 
+    color: #ecf0f1; 
+    padding: 40px 20px; }
+
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: space-between; 
+    max-width: 1200px; 
+    margin: auto; 
+    gap: 30px; 
+}
+
+
+.footer-column {
+    flex:  200px; 
+    padding: 10px;
+}
+
+.footer-column h3 {
+    color: #ecf0f1; 
+    font-size: 30px; 
+    margin-bottom: 20px; 
+}
+
+.footer-column ul {
+    list-style-type: none; 
+    padding: 0;
+    margin: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px; 
+}
+
+.footer-column a {
+    color: #ecf0f1; 
+    text-decoration: none; 
+    
+}
+
+
+
+
+.footer-bottom {
+    text-align: center; 
+    border-top: 1px solid #34495e; 
+    padding-top: 20px;
+    margin-top: 20px;
+} */

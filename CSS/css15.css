@@ -1,0 +1,38 @@
+.filters {
+    text-align: center;
+    margin: 20px;
+}
+
+.filters button {
+    margin: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    padding: 20px;
+}
+
+.photo img {
+    width: 100%;
+    height: auto;
+}
+
+.photo.hidden {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .gallery {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}

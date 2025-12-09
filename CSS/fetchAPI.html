@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Data Fetcher</title>
+    <link rel="stylesheet" href="css25.css">
+</head>
+<body>
+    <div class="container">
+        <h1>API Data Fetcher</h1>
+        
+        <div class="api-section">
+            <h2>GitHub Users</h2>
+            <button onclick="fetchGitHubUsers()">Fetch Users</button>
+            <div id="github-data"></div>
+        </div>
+
+        <div class="api-section">
+            <h2>Weather</h2>
+            <button onclick="fetchWeather()">Fetch Weather</button>
+            <div id="weather-data"></div>
+        </div>
+
+        <div class="api-section">
+            <h2>News</h2>
+            <button onclick="fetchNews()">Fetch News</button>
+            <div id="news-data"></div>
+        </div>
+
+        <div class="api-section">
+            <h2>Movies</h2>
+            <button onclick="fetchMovies()">Fetch Movies</button>
+            <div id="movies-data"></div>
+        </div>
+    </div>
+
+    <script src="js25.js"></script>
+</body>
+</html>

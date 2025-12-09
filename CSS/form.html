@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>task21</title>
+  <link rel="stylesheet" href="css21.css">
+</head>
+<body>
+
+<form id="form">
+<div class="container">
+
+<center><h2>Registration Form</h2></center>
+<br><br>
+
+<div class="row">
+  <div class="field">
+    <input type="text" id="firstName" placeholder="First Name *">
+    <span id="firstNameError"></span>
+  </div>
+
+  <div class="field">
+    <input type="text" id="lastName" placeholder="Last Name *">
+    <span id="lastNameError"></span>
+  </div>
+</div>
+
+
+<div class="row">
+  <div class="field">
+    <input type="email" id="email" placeholder="Email *">
+    <span id="emailError"></span>
+  </div>
+
+  <div class="field">
+    <input type="password" id="password" placeholder="Password *">
+    <span id="passwordError"></span>
+  </div>
+</div>
+
+
+<div class="row">
+  <div class="field">
+    <input type="number" id="number" placeholder="Phone Number *">
+    <span id="numberError"></span>
+  </div>
+
+  <div class="field">
+    <input type="number" id="age" placeholder="Age *">
+    <span id="ageError"></span>
+  </div>
+</div>
+
+<div class="row">
+  <div class="field">
+    <input type="date" id="birthdate" placeholder="Birthdate *" required>
+    <span id="birthdateError"></span>
+  </div>
+
+  <div class="field">
+    <input type="text" id="address" placeholder="Address *">
+    <span id="addressError"></span>
+  </div>
+</div>
+
+
+<div class="row">
+  <div class="field">
+    <select id="gender">
+      <option value="">Select Gender *</option>
+      <option>Male</option>
+      <option>Female</option>
+      <option>Other</option>
+    </select>
+    <span id="genderError"></span>
+  </div>
+
+  <div class="field">
+    <select id="qualification">
+      <option value="">Qualification *</option>
+      <option>10th</option>
+      <option>12th</option>
+      <option>Graduation</option>
+      <option>Master</option>
+    </select>
+    <span id="qualificationError"></span>
+  </div>
+</div>
+
+<!-- School & Class -->
+<div class="row">
+  <div class="field">
+    <input type="text" id="schoolname" placeholder="School Name *">
+    <span id="schoolError"></span>
+  </div>
+
+  <div class="field">
+    <input type="text" id="class" placeholder="Class *">
+    <span id="classError"></span>
+  </div>
+</div>
+
+<!-- Parents -->
+<div class="row">
+  <div class="field">
+    <input type="text" id="mothername" placeholder="Mother Name *" required>
+    <span id="motherNameError"></span>
+  </div>
+
+  <div class="field">
+    <input type="text" id="Moccupation" placeholder="Mother Occupation *" required>
+    <span id="motherOccError"></span>
+  </div>
+</div>
+
+<div class="row">
+  <div class="field">
+    <input type="text" id="fathername" placeholder="Father Name *" required>
+    <span id="fatherNameError"></span>
+  </div>
+
+  <div class="field">
+    <input type="text" id="Foccupation" placeholder="Father Occupation *" required>
+    <span id="fatherOccError"></span>
+  </div>
+</div>
+
+<!-- City, State -->
+<div class="row">
+  <div class="field">
+    <input type="text" id="city" placeholder="City *">
+    <span id="cityError"></span>
+  </div>
+
+  <div class="field">
+    <input type="text" id="state" placeholder="State *">
+    <span id="stateError"></span>
+  </div>
+</div>
+
+<!-- Pincode -->
+<div class="row">
+  <div class="field">
+    <input type="number" id="pincode" placeholder="Pincode *">
+    <span id="pincodeError"></span>
+  </div>
+</div>
+
+<!-- Skills -->
+<div class="row">
+  <div class="field">
+    <label>Skills:</label>
+
+    <div class="skills-row">
+      <label><input type="checkbox" name="skills" value="HTML"> HTML</label>
+      <label><input type="checkbox" name="skills" value="CSS"> CSS</label>
+      <label><input type="checkbox" name="skills" value="JS"> JS</label>
+      <label><input type="checkbox" name="skills" value="Bootstrap"> Bootstrap</label>
+    </div>
+
+    <span id="skillError"></span>
+  </div>
+</div>
+
+
+<!-- Submit -->
+<div class="row ">
+  <button type="submit">Submit</button>
+</div>
+
+</div>
+</form>
+
+<script src="js21.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>task21</title>
+  <link rel="stylesheet" href="css21.css">
+</head>
+<body>
+<form id="form">
+<div class="container">
+<center><h2>Registration Form</h2></center>
+<br><br>
+<div class="row">
+  <div class="field">
+    <input type="text" id="firstName" placeholder="First Name *">
+    <span id="firstNameError"></span>
+  </div>
+
+  <div class="field">
+    <input type="text" id="lastName" placeholder="Last Name *">
+    <span id="lastNameError"></span>
+  </div>
+</div>
+
+<div class="row">
+  <div class="field">
+    <input type="email" id="email" placeholder="Email *">
+    <span id="emailError"></span>
+  </div>
+
+  <div class="field">
+    <input type="password" id="password" placeholder="Password *">
+    <span id="passwordError"></span>
+  </div>
+</div>
+
+<div class="row">
+  <div class="field">
+    <input type="number" id="number" placeholder="Phone Number *">
+    <span id="numberError"></span>
+  </div>
+</div>
+
+
+  <input type="number" id="age" placeholder="Age *">
+  <span id="ageError"></span>
+</div>
+
+<div class="row">
+  <input type="date" id="birthdate" placeholder="Birthdate *" required>
+  <span id="birthdateError"></span>
+
+  <input type="text" id="address" placeholder="Address *">
+  <span id="addressError"></span>
+</div>
+
+<div class="row">
+  <select id="gender">
+    <option value="">Select Gender *</option>
+    <option>Male</option>
+    <option>Female</option>
+    <option>Other</option>
+  </select>
+  <span id="genderError"></span>
+
+  <select id="qualification">
+    <option value="">Qualification *</option>
+    <option>10th</option>
+    <option>12th</option>
+    <option>Graduation</option>
+    <option>Master</option>
+  </select>
+  <span id="qualificationError"></span>
+</div>
+
+<div class="row">
+  <input type="text" id="schoolname" placeholder="School Name *">
+  <span id="schoolError"></span>
+
+  <input type="text" id="class" placeholder="Class *">
+  <span id="classError"></span>
+</div>
+<div class="row">
+  <input type="text" id="mothername" placeholder="Mother Name *" required>
+  <span id="motherNameError"></span>
+
+  <input type="text" id="Moccupation" placeholder="Mother Occupation *" required>
+  <span id="motherOccError"></span>
+</div>
+
+<div class="row">
+  <input type="text" id="fathername" placeholder="Father Name *" required>
+  <span id="fatherNameError"></span>
+
+  <input type="text" id="Foccupation" placeholder="Father Occupation *" required>
+  <span id="fatherOccError"></span>
+</div>
+
+<div class="row">
+  <input type="text" id="city" placeholder="City *">
+  <span id="cityError"></span>
+
+  <input type="text" id="state" placeholder="State *">
+  <span id="stateError"></span>
+</div>
+
+<div class="row">
+  <input type="number" id="pincode" placeholder="Pincode *">
+  <span id="pincodeError"></span>
+</div>
+
+<div class="row">
+  <label>Skills:</label><br>
+  <input type="checkbox" name="skills" value="HTML"> HTML
+  <input type="checkbox" name="skills" value="CSS"> CSS
+  <input type="checkbox" name="skills" value="JS"> JS
+  <input type="checkbox" name="skills" value="Bootstrap"> Bootstrap
+  <span id="skillError"></span>
+</div>
+
+<div class="row">
+<button type="submit">Submit</button>
+</div>
+
+</div>
+</form>
+
+<script src="js21.js">
+  console.log('js load');
+  
+</script>
+</body>
+</html> -->

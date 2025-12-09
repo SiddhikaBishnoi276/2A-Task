@@ -1,0 +1,134 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: black;
+    background: lightgray;
+    padding: 20px;
+}
+
+.resume {
+    max-width: 800px;
+    margin: 0px auto;
+    background: white;
+    padding: 40px;
+    /* box-shadow: 0px 0px 10px gray; */
+}
+
+header {
+    text-align: center;
+    border-bottom: 2px solid black;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+.line {
+    border: 1px solid black;
+}
+header h1 {
+    font-size: 40px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 19px;
+    color: gray;
+    margin-bottom: 15px;
+}
+
+.contact {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.contact span {
+    font-size: 14px;
+}
+
+section {
+    margin-bottom: 25px;
+}
+
+h2 {
+    font-size: 22px;
+ 
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    color: black;
+}
+
+h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.company {
+    color: gray;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+.job {
+    margin-bottom: 20px;
+}
+
+ul {
+    margin-left: 20px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-list span {
+    background: lightgray;
+    padding: 5px 10px;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    .resume {
+        padding: 20px;
+    }
+    
+    header h1 {
+        font-size: 32px;
+    }
+    
+    .contact {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+
+@media (max-width: 480px) {
+    .resume {
+        padding: 15px;
+    }
+    
+    header h1 {
+        font-size: 29px;
+    }
+    
+    .skill-list {
+        justify-content: center;
+    }
+}

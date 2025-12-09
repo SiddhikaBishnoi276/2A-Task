@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="css27.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="score">Score: <span id="score">0</span></div>
+            <div class="timer">Time: <span id="timer">59</span>s</div>
+        </div>
+        
+        <div class="quiz-container">
+            <div id="question-container">
+                <h2 id="question"></h2>
+                <div id="options"></div>
+            </div>
+            
+            <button id="next-btn" onclick="nextQuestion()">Next</button>
+        </div>
+        
+        <div id="result-container" class="hidden">
+            <h2>Quiz Complete!</h2>
+            <p>Final Score: <span id="final-score"></span></p>
+            <button onclick="restartQuiz()">Restart</button>
+        </div>
+    </div>
+    
+    <script src="js277.js"></script>
+</body>
+</html>

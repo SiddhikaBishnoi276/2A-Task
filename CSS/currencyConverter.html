@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Currency Converter</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+     rel="stylesheet">
+    <link rel="stylesheet" href="css26.css">
+</head>
+<body >
+   
+  <div class="container-fluid bg-dark rounded p-4">
+     <center> <h2 class="heading">Currency Converter</h2></center>
+    <input type="number" id="amount" placeholder="Enter amount" value="1">
+    <select id="fromCurrency">
+         <option value="USD">USD</option>
+         <option value="EUR">EUR</option>
+         <option value="GBP">GBP</option>
+         <option value="JPY">JPY</option>
+         <option value="PKR">PKR</option>
+         <option value="INR">INR</option>
+         <option value="AUD">AUD</option>
+         <option value="CAD">CAD</option>
+         <option value="AED">AED</option>
+          <option value="CHF">CHF</option>
+    </select>
+
+    <select id="toCurrency">
+         <option value="EUR">EUR</option>
+         <option value="USD">USD</option>
+          <option value="GBP">GBP</option>
+         <option value="JPY">JPY</option>
+         <option value="PKR">PKR</option>
+         <option value="INR">INR</option>
+         <option value="AUD">AUD</option>
+         <option value="CAD">CAD</option>
+         <option value="AED">AED</option>
+         <option value="CHF">CHF</option>
+    </select>
+    <button onclick="convertCurrency()">Convert</button>
+    <div id="result"></div>
+  </div>
+
+    <script src="js26.js"></script>
+</body>
+</html>

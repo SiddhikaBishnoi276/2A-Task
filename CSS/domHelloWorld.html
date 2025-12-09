@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello World Project</title>
+    <link rel="stylesheet" href="css19.css">
+</head>
+<body>
+    
+    <div class="container bg-light"> 
+        <br><br><br>
+         <div class="container">
+        <h1>Hello World </h1>
+        <div id="content">Hello every one!</div>
+        <button onclick="changeContent()">Change Content</button>
+        <button onclick="resetContent()">Reset</button>
+    </div>
+    <br><br>
+    <br>
+    </div>
+
+    <script src="js19.js"></script>
+</body> 
+</html>
+
+
+
+
+
+
+
+
+<!-- 
+async -await
+async function getAllData(){
+await getData(1);
+await getData(2);
+await getData(3);
+await getData(4);
+await getData(5);
+}
+
+
+
+function getdata(dataid  ){
+return new Promise((resolve,reject)=>{
+setTimeout(()={
+ console.log("data",dataid);
+ resolve("success");
+} , 3000);
+});
+}
+
+
+
+promise  chain
+getData(1).then((res) =>{
+return getData(2);
+}).then((res) =>{
+return getData(3);
+}).then((res) =>{
+console.log(res);
+});
+ -->
+
+ <!-- 
+ callback hell 
+ getData(1,()=>{
+ console.log("getting data ");
+ getData(2,()=> {
+ console.log("getting data ..");
+ getData(3,()=> {
+ console.log("getting data ..");
+ 
+ });
+ });
+ }); -->

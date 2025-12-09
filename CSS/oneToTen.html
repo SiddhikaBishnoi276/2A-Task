@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sant Singaji College</title>
+<link rel="stylesheet" href="style1.css">
+<link rel="shortcut icon" href="Image/Aimage/Aimage02.png" type="image/x-icon">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar">
+        <div class="container nav-wrapper">
+            <div class="logo">
+                <img src="Image/Aimage/Aimage02.png" alt="Logo">
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#about">ABOUT US</a></li>
+                <li><a href="#courses">COURSES</a></li>
+                <li><a href="#">PLACEMENTS</a></li>
+                <li><a href="#">WHAT WE DO</a></li>
+                <li><a href="#">GET INVOLVED</a></li>
+                <li><a href="#">SNS-SVS</a></li>
+                <li><a href="#">ITEG</a></li>
+                <li><a href="#">MEG</a></li>
+                <li><a href="#">BEG</a></li>
+                <li><button class="btn">CONTACT US</button></li>
+            </ul>
+            
+            
+        </div>
+    </nav>
+</header>
+
+
+<section id="home" class="hero-section">
+    <div class="container hero-box">
+        <div class="hero-text">
+            <h1>Welcome</h1>
+            <h2>Sant Sighaji Institute of Science & Management Sandalpur</h2>
+        </div>
+
+        <div class="hero-img">
+            <img src="Image/Aimage/image.png" alt="College">
+        </div>
+    </div>
+</section>
+
+=
+<section id="about" class="about-section">
+    <div class="container">
+        <h2 class="section-title">About Us</h2>
+
+        <p>Sant Singaji Educational Society (SSES) was established in 2010, with a view to create social and economic transformation in one of the most backward areas...</p>
+    </div>
+</section>
+
+=
+<section id="courses" class="course-section">
+    <div class="container">
+        <h2 class="section-title white">Course List With Duration & Fees</h2>
+
+        <table class="tablee">
+            <thead>
+                <tr>
+                    <th>Course</th>
+                    <th>Duration</th>
+                    <th>Fees (per year)</th>
+                    <th>Total Fees</th>
+                    <th>Notes</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr><td>BCA + ITEG</td><td>3 years</td><td>₹ 35,000</td><td>₹ 1,05,000</td><td>Professional & IT-focused curriculum</td></tr>
+                <tr><td>BSc + BEG</td><td>3 years</td><td>₹ 21,000</td><td>₹ 63,000</td><td>Science stream</td></tr>
+                <tr><td>BCom</td><td>3 years</td><td>₹ 25,000</td><td>₹ 75,000</td><td>Accounting basics</td></tr>
+                <tr><td>BBA + MEG</td><td>3 years</td><td>₹ 28,000</td><td>₹ 84,000</td><td>Management + module</td></tr>
+                <tr><td>BTech</td><td>4 years</td><td>₹ 80,000</td><td>₹ 3,20,000</td><td>Engineering professional</td></tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+
+
+<section id="registration">
+  <h2 class="section-title">Registration Form</h2>
+  <hr>
+
+  <form action="php" method="get" class="form-box">
+    <label>Name :</label>
+    <input type="text" name="name" placeholder="Enter Your Name">
+
+    <label>Gmail :</label>
+    <input type="email" name="Email" placeholder="Enter your Gmail">
+
+    <label>Gender:</label>
+    <div class="gender">
+      <input type="radio" name="gender" value="Male"> Male
+      <input type="radio" name="gender" value="Female"> Female
+    </div>
+
+    <label>Course :</label>
+    <div class="course">
+      <input type="checkbox" name="Course" value="BCA"> BCA
+      <input type="checkbox" name="Course" value="B.SC"> B.SC
+      <input type="checkbox" name="Course" value="BBA"> BBA
+      <input type="checkbox" name="Course" value="B.com"> B.com
+      <input type="checkbox" name="Course" value="ITEG"> ITEG
+      <input type="checkbox" name="Course" value="MEG"> MEG
+      <input type="checkbox" name="Course" value="BEG"> BEG
+    </div>
+
+    <label>Track:</label>
+    <select name="city">
+      <option value="Harda">Harda</option>
+      <option value="Khategaon">Khategaon</option>
+      <option value="Kannod">Kannod</option>
+      <option value="Nahalkheda">Nahalkheda</option>
+    </select>
+
+    <button type="submit" id="btn">Submit</button>
+  </form>
+</section>
+
+
+
+<!-- <section id="content">
+  <h2 class="section-title">Basic HTML Practice</h2>
+
+  <h3>Heading 3</h3>
+  <h4>Heading 4</h4>
+  <h5>Heading 5</h5>
+  <h6>Heading 6</h6>
+
+  <h4>Using Paragraph Tag</h4>
+  <p>This is using paragraph tag</p>
+
+  <h4>Using Link</h4>
+  <a href="https://www.google.com/" target="_blank">
+    <img src="https://play-lh.googleusercontent.com/1-hPxafOxdYpYZEOKzNIkSP43HXCNftVJVttoo4ucl7rsMASXW3Xr6GlXURCubE1tA=w3840-h2160-rw"
+         alt="Google Logo"
+         width="300">
+  </a>
+
+  <h4>Using List</h4>
+  <ul>2A :
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JS</li>
+    <li>Bootstrap</li>
+    <li>GitHub</li>
+  </ul>
+</section> -->
+
+<section class="cards">
+  <div class="cardd">
+    <img src="/Image/Aimage/Aimage03.jpg" alt="imageforcard" >
+    <div class="cardHeading">
+      <h3>B-tech</h3>
+      <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptates, alias. Ipsam laudantium accusantium quam voluptas aut quasi quisquam obcaecati vitae, eligendi suscipit facere, quod facilis ex labore quis sed adipisci!</p>
+      <button class="button"> <a href="#">Read More </a></button>
+     
+    </div>
+  </div>
+
+  <div class="cardd">
+    <img src="/Image/Aimage/Aimage06.jpg" alt="imageforcard" >
+    <div class="cardHeading">
+      <h3>Student</h3>
+      <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptates, alias. Ipsam laudantium accusantium quam voluptas aut quasi quisquam obcaecati vitae, eligendi suscipit facere, quod facilis ex labore quis sed adipisci!</p>
+      <button class="button"> <a href="#">Read More </a></button>
+     
+    </div>
+  </div>
+
+  <div class="cardd">
+    <img src="/Image/Aimage/Aimage05.jpg" alt="imageforcard" >
+    <div class="cardHeading">
+      <h3>Student</h3>
+      <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptates, alias. Ipsam laudantium accusantium quam voluptas aut quasi quisquam obcaecati vitae, eligendi suscipit facere, quod facilis ex labore quis sed adipisci!</p>
+      <button class="button"> <a href="#">Read More </a></button>
+     
+    </div>
+  </div>
+</section>
+
+<section id="table-section">
+  <!-- <h2 class="section-title">Using Table</h2> -->
+
+  <table id="Tdata">
+    <caption>Task Track</caption>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Level</th>
+        <th>Task</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Siddhika</td><td>2A</td><td>1</td></tr>
+      <tr><td>Sakshi</td><td>2A</td><td>1</td></tr>
+      <tr><td>Akansha</td><td>2A</td><td>1</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="gallery" class="gallery-section">
+    <h2 class="section-title">Our Gallery</h2>
+    <div class="Flex-container">
+        <div class="gallery">
+            <div class="img1"><img src="Image/Aimage/Aimage03.jpg" alt="Gallery Image"></div>
+            <div class="img1"><img src="Image/Aimage/Aimage06.jpg" alt="Gallery Image"></div>
+            <div class="img1"><img src="Image/Aimage/Aimage05.jpg" alt="Gallery Image"></div>
+            <div class="img1"><img src="Image/Aimage/Aimage06.jpg" alt="Gallery Image"></div>
+        </div>
+    </div>
+</section>
+
+
+<section id="video">
+  <h2 class="section-title">College Video</h2>
+  <iframe width="857" height="490"
+    src="https://www.youtube.com/embed/7foOtcoxV9k"
+    title="Empowering Rural Youth | Sant Singaji College"
+    allowfullscreen></iframe>
+</section>
+
+
+
+<section id="map">
+  <h2 class="section-title">Campus Location</h2>
+ <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3684.4186847098285!2d76.95878577596044!3d22.563438879498232!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397d11f954c79035%3A0x18ed5caafcc5f277!2sSant%20Singaji%20Institute%20of%20Science%20and%20Management%20Sandalpur!5e0!3m2!1sen!2sin!4v1763912613442!5m2!1sen!2sin" width="900" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</section>
+
+
+<footer class="footer">
+    <p>© 2018 All rights reserved. SSISM by Singaji Software Solutions</p>
+</footer>
+<script src="demo.js"></script>
+
+
+</body>
+</html>

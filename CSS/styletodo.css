@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: rgb(207, 196, 255);
+}
+
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+   
+}
+
+.input-section {
+    margin-bottom: 20px;
+}
+
+#taskInput {
+    padding: 8px;
+    width: 70%;
+}
+
+#addBtn {
+    padding: 8px 15px;
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#taskList {
+    list-style: none;
+    padding: 0;
+}
+
+.task-item {
+    padding: 10px;
+    margin-bottom: 5px;
+    border: 1px solid #ddd;
+}
+
+.task-text {
+    cursor: pointer;
+}
+
+.task-text.completed {
+    text-decoration: line-through;
+}
+
+.delete-btn {
+    background: #db6974;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    float: right;
+}

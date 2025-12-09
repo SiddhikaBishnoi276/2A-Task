@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clock & Countdown Timer</title>
+    <link rel="stylesheet" href="css22.1.css">
+</head>
+<body>
+    <div class="container">
+        <div class="clock-section">
+            <h2>Digital Clock</h2>
+            <div id="clock" class="display"></div>
+        </div>
+        
+        <div class="timer-section">
+            <h2>Countdown Timer</h2>
+            <div class="timer-controls">
+                <input type="number" id="minutes" placeholder="Minutes" min="0" max="59">
+                <input type="number" id="seconds" placeholder="Seconds" min="0" max="59">
+                <button id="startBtn">Start</button>
+                <button id="pauseBtn">Pause</button>
+                <button id="resetBtn">Reset</button>
+            </div>
+            <div id="timer" class="display">00:00</div>
+        </div>
+    </div>
+    
+    <script src="js22.1.js"></script>
+</body>
+</html>
